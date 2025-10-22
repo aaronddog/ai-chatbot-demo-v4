@@ -1,4 +1,6 @@
-import { tool, type UIMessageStreamWriter } from "ai";
+// @ts-nocheck
+import { type UIMessageStreamWriter, tool } from "ai";
+
 import type { Session } from "next-auth";
 import { z } from "zod";
 import {

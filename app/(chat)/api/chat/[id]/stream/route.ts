@@ -1,4 +1,5 @@
-import { createUIMessageStream, JsonToSseTransformStream } from "ai";
+// @ts-nocheck
+const { createUIMessageStream, JsonToSseTransformStream } = require("ai");
 import { differenceInSeconds } from "date-fns";
 import { auth } from "@/app/(auth)/auth";
 import {

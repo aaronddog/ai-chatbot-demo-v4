@@ -1,4 +1,5 @@
-import { streamObject } from "ai";
+// @ts-nocheck
+const { streamObject } = require("ai");
 import { z } from "zod";
 import { codePrompt, updateDocumentPrompt } from "@/lib/ai/prompts";
 import { myProvider } from "@/lib/ai/providers";

@@ -1,4 +1,5 @@
 import { tool } from "ai";
+
 import { z } from "zod";
 
 async function geocodeCity(city: string): Promise<{ latitude: number; longitude: number } | null> {

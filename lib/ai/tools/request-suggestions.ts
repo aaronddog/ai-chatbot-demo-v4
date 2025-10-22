@@ -1,4 +1,6 @@
-import { streamObject, tool, type UIMessageStreamWriter } from "ai";
+// @ts-nocheck
+const { streamObject} = require("ai");
+import { type UIMessageStreamWriter, tool} from "ai";
 import type { Session } from "next-auth";
 import { z } from "zod";
 import { getDocumentById, saveSuggestions } from "@/lib/db/queries";

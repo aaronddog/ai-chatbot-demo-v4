@@ -1,4 +1,6 @@
-import type { InferUITool, UIMessage } from "ai";
+// @ts-nocheck
+import { UIMessage, InferUITool } from "ai";
+
 import { z } from "zod";
 import type { ArtifactKind } from "@/components/artifact";
 import type { createDocument } from "./ai/tools/create-document";

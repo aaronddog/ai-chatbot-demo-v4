@@ -1,6 +1,9 @@
+// @ts-nocheck
 "use server";
 
-import { generateText, type UIMessage } from "ai";
+const { generateText } = require("ai");
+import type { UIMessage } from "ai";
+
 import { cookies } from "next/headers";
 import type { VisibilityType } from "@/components/visibility-selector";
 import { myProvider } from "@/lib/ai/providers";

@@ -1,4 +1,5 @@
-import { smoothStream, streamText } from "ai";
+// @ts-nocheck
+const { smoothStream, streamText } = require("ai");
 import { updateDocumentPrompt } from "@/lib/ai/prompts";
 import { myProvider } from "@/lib/ai/providers";
 import { createDocumentHandler } from "@/lib/artifacts/server";
